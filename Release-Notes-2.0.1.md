@@ -13,3 +13,11 @@ In order to update an existing installation of Nominatim, follow these steps:
 3. Install the new code into your postgres database by running:
 
         ./utils/setup.php --create-functions --enable-diff-updates --create-partition-functions
+
+Please note that this only works if your database is already ready for 64 bit IDs. To check that print the version of your osm2pgsql:
+
+    me@home > cd nominatim
+    me@home > ./osm2pgsql/osm2pgsql
+    osm2pgsql SVN version 0.81.0 (64bit id space)
+
+It should say `64bit id space` as above. If it says `32bit id space`, then you need to reimport your database from scratch.
