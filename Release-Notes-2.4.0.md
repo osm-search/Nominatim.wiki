@@ -1,0 +1,1 @@
+See https://github.com/twain47/Nominatim/releases/tag/v2.4.0
